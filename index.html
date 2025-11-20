@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Гиперссылки и форма</title>
+
+    <!-- Bootstrap (для сетки и адаптивности) -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+    </head>
+    <body>
+    <header id="header" class="py-3 mb-4 border-bottom bg-light">
+        <div class="container d-flex flex-wrap justify-content-center align-items-center">
+        <a href="#" class="d-flex align-items-center mb-2 mb-lg-0 me-lg-auto text-decoration-none">
+            <img src="logolapka.png" alt="Логотип" height="50" />
+            <span class="fs-4 ms-3 text-purple">Название сайта</span>
+        </a>
+        <nav class="nav nav-pills">
+            <a class="nav-link" href="#">Ссылка меню 1</a>
+            <a class="nav-link" href="#">Ссылка 2</a>
+            <a class="nav-link" href="#">Ссылка 3</a>
+        </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Таблица -->
+        <section id="table-section" class="mb-5">
+        <h2 class="mb-3 text-center">Таблица</h2>
+        <div class="table-responsive">
+            <table id="custom-table" class="table table-bordered text-center align-middle">
+            <thead class="table-light">
+                <tr>
+                <th>Колонка 1</th>
+                <th>Колонка 2</th>
+                <th>Колонка 3</th>
+                <th>Колонка 4</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                <td>Ячейка 1</td><td>Ячейка 2</td><td>Ячейка 3</td><td>Ячейка 4</td>
+                </tr>
+                <tr>
+                <td>Ячейка 5</td><td colspan="2">Объединенная ячейка</td><td>Ячейка 8</td>
+                </tr>
+                <tr>
+                <td>Ячейка 9</td><td>Ячейка 10</td><td>Ячейка 11</td><td rowspan="2">Объединенная ячейка</td>
+                </tr>
+                <tr>
+                <td>Ячейка 13</td><td>Ячейка 14</td><td>Ячейка 15</td>
+                </tr>
+                <tr>
+                <td>Ячейка 17</td><td>Ячейка 18</td><td>Ячейка 19</td><td>Ячейка 20</td>
+                </tr>
+                <tr><td colspan="4">Ячейка на всю ширину</td></tr>
+            </tbody>
+            </table>
+        </div>
+        </section>
+
+        <!-- Ссылки -->
+        <section id="hyperlinks" class="mb-5">
+        <h2 class="text-center mb-3">Список гиперссылок</h2>
+        <ol class="mx-auto" style="max-width: 700px;">
+            <li><a href="http://kubsu.ru">Абсолютная гиперссылка...</a></li>
+            <li><a href="https://www.kubsu.ru/index.php">Абсолютная в https...</a></li>
+            <li><a href="https://kubsu.ru/"><img src="kotik.jpg" alt="Котик" width="250" class="img-fluid" /></a></li>
+            <li><a href="/library">Сокращенная ссылка</a></li>
+            <li><a href="/">Сокращенная на главную</a></li>
+            <li><a href="#form">Ссылка на фрагмент текущей страницы</a></li>
+            <li><a href="https://example.com/page?param1=value1&param2=value2&param3=value3">Ссылка с параметрами</a></li>
+            <li><a href="https://www.kubsu.ru/ru/node/38921?id=12345">Ссылка с id</a></li>
+            <li><a href="page.html">Относительная ссылка</a></li>
+            <li><a href="about/index.html">В каталог about</a></li>
+            <li><a href="../parent.html">На уровень выше</a></li>
+            <li><a href="../../grandparent.html">На два уровня выше</a></li>
+            <li>Это <a href="https://www.kubsu.ru/ru/abiturient/campaign2025">контекстная ссылка</a>.</li>
+            <li><a href="https://ru.wikipedia.org/wiki/HTML#Версии">Фрагмент другой страницы</a></li>
+            <li>Ссылка из карты изображения:</li>
+            <img src="kvadrat.png" width="100" usemap="#examplemap" />
+            <img src="krug.png" width="100" usemap="#examplemap" />
+            <map name="examplemap">
+            <area shape="rect" coords="0,0,150,150" href="https://kubsu.ru/ru/university/library" alt="Прямоугольная" />
+            <area shape="circle" coords="225,225,250" href="https://2gis.ru/krasnodar/firm/3237490513369361" alt="Круглая" />
+            </map>
+            <li><a href="">Ссылка с пустым href</a></li>
+            <li><a>Ссылка без href</a></li>
+            <li><a href="https://www.twitch.tv/" rel="nofollow">nofollow</a></li>
+            <li><a href="https://www.leagueoflegends.com/ru-ru/download/" rel="noindex">noindex</a></li>
+            <li>
+            <ol>
+                <li><a href="https://ru.wikipedia.org/wiki/HTML">HTML Wiki</a></li>
+                <li><a href="https://vk.com/fckubsu">Fckubsu</a></li>
+                <li><a href="https://ru.uefa.com/uefachampionsleague/standings/">UEFA</a></li>
+            </ol>
+            </li>
+            <li><a href="ftp://user:password@example.com/file.txt">FTP файл</a></li>
+        </ol>
+        </section>
+
+        <!-- Форма -->
+        <section id="form-section" class="mb-5">
+        <h2 id="form" class="text-center mb-3">Форма</h2>
+        <form class="row g-3 mx-auto" style="max-width: 600px;">
+            <div class="col-12">
+            <label class="form-label">ФИО:</label>
+            <input type="text" class="form-control" name="fio" required />
+            </div>
+            <div class="col-md-6">
+            <label class="form-label">Телефон:</label>
+            <input type="tel" class="form-control" name="phone" required />
+            </div>
+            <div class="col-md-6">
+            <label class="form-label">E-mail:</label>
+            <input type="email" class="form-control" name="email" required />
+            </div>
+            <div class="col-md-6">
+            <label class="form-label">Дата рождения:</label>
+            <input type="date" class="form-control" name="birthdate" required />
+            </div>
+            <div class="col-md-6">
+            <label class="form-label">Пол:</label><br />
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="gender" value="male" required />
+                <label class="form-check-label">Мужской</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="gender" value="female" />
+                <label class="form-check-label">Женский</label>
+            </div>
+            </div>
+            <div class="col-12">
+            <label class="form-label">Любимый язык программирования:</label>
+            <select class="form-select" name="languages" multiple size="5">
+                <option>Pascal</option><option>C</option><option>C++</option>
+                <option>JavaScript</option><option>Python</option>
+            </select>
+            </div>
+            <div class="col-12">
+            <label class="form-label">Биография:</label>
+            <textarea class="form-control" name="bio" rows="4"></textarea>
+            </div>
+            <div class="col-12">
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" required />
+                <label class="form-check-label">С контрактом ознакомлен(а)</label>
+            </div>
+            </div>
+            <div class="col-12 text-center">
+            <button type="submit" class="btn btn-pink px-4">Сохранить</button>
+            </div>
+        </form>
+        </section>
+        <section class="calculator-section">
+        <h2>Калькулятор стоимости заказа</h2>
+        <form id="calcForm">
+            <label for="product">Выберите кота:</label>
+            <select id="product" name="product" required>
+            <option value="15000">Мейн-кун — 15000₽</option>
+            <option value="20000">Манчкин  — 20000₽</option>
+            <option value="10000">Британский — 10000₽</option>
+            </select>
+
+            <label for="quantity">Количество:</label>
+            <input type="number" id="quantity" name="quantity" min="1" placeholder="Введите количество" required>
+
+            <button type="submit">Посчитать стоимость</button>
+        </form>
+
+        <p id="result"></p>
+        </section>
+    </main>
+
+    <footer id="footer" class="text-center py-3 bg-light border-top">
+    <p>Aсриянц Александра ПИ22/2</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
